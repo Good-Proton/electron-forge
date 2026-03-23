@@ -1,7 +1,7 @@
 import * as path from 'path';
 
-import { PluginBase, StartOptions } from '@electron-forge/plugin-base';
-import { ForgeHookMap, ResolvedForgeConfig } from '@electron-forge/shared-types';
+import { PluginBase, StartOptions } from '@linked-helper/electron-forge-plugin-base';
+import { ForgeHookMap, ResolvedForgeConfig } from '@linked-helper/electron-forge-shared-types';
 
 import { CompilePluginConfig } from './Config';
 import { createCompileHook } from './lib/compile-hook';

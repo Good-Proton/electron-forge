@@ -5,29 +5,29 @@ module.exports = {
   rebuildConfig: {},
   makers: [
     {
-      name: '@electron-forge/maker-squirrel',
+      name: '@linked-helper/electron-forge-maker-squirrel',
       config: {},
     },
     {
-      name: '@electron-forge/maker-zip',
+      name: '@linked-helper/electron-forge-maker-zip',
       platforms: ['darwin'],
     },
     {
-      name: '@electron-forge/maker-deb',
+      name: '@linked-helper/electron-forge-maker-deb',
       config: {},
     },
     {
-      name: '@electron-forge/maker-rpm',
+      name: '@linked-helper/electron-forge-maker-rpm',
       config: {},
     },
   ],
   plugins: [
     {
-      name: '@electron-forge/plugin-auto-unpack-natives',
+      name: '@linked-helper/electron-forge-plugin-auto-unpack-natives',
       config: {},
     },
     {
-      name: '@electron-forge/plugin-webpack',
+      name: '@linked-helper/electron-forge-plugin-webpack',
       config: {
         mainConfig: './webpack.main.config.js',
         renderer: {

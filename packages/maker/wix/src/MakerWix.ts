@@ -1,7 +1,7 @@
 import path from 'path';
 
-import { MakerBase, MakerOptions } from '@electron-forge/maker-base';
-import { ForgePlatform } from '@electron-forge/shared-types';
+import { MakerBase, MakerOptions } from '@linked-helper/electron-forge-maker-base';
+import { ForgePlatform } from '@linked-helper/electron-forge-shared-types';
 import chalk from 'chalk';
 import { MSICreator, MSICreatorOptions } from 'electron-wix-msi/lib/creator';
 import logSymbols from 'log-symbols';

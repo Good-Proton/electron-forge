@@ -1,6 +1,6 @@
 ## publisher-nucleus
 
-`@electron-forge/publisher-nucleus` publishes all your artifacts to an instance of Nucleus Update Server where users will be able to download them. This update service supports all three platforms.
+`@linked-helper/electron-forge-publisher-nucleus` publishes all your artifacts to an instance of Nucleus Update Server where users will be able to download them. This update service supports all three platforms.
 
 Check out the README at [`atlassian/nucleus`](https://github.com/atlassian/nucleus) for more information on this project.
 
@@ -12,7 +12,7 @@ module.exports = {
   // ...
   publishers: [
     {
-      name: '@electron-forge/publisher-nucleus',
+      name: '@linked-helper/electron-forge-publisher-nucleus',
       config: {
         host: 'https://my-nucleus.mysite.com',
         appId: 1,

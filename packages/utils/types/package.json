@@ -1,6 +1,6 @@
 {
-  "name": "@electron-forge/shared-types",
-  "version": "6.4.2",
+  "name": "@linked-helper/electron-forge-shared-types",
+  "version": "6.4.4",
   "description": "Shared types across Electron Forge",
   "repository": "https://github.com/electron/forge",
   "author": "Samuel Attard",
@@ -16,7 +16,7 @@
     "node": ">= 14.17.5"
   },
   "publishConfig": {
-    "access": "public"
+    "access": "restricted"
   },
   "files": [
     "dist",

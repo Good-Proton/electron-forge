@@ -10,7 +10,7 @@
           }
         },
         {
-          "name": "@electron-forge/non-existent-forge-maker"
+          "name": "@linked-helper/electron-forge-non-existent-forge-maker"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
-  "name": "@electron-forge/plugin-vite",
-  "version": "6.4.2",
+  "name": "@linked-helper/electron-forge-plugin-vite",
+  "version": "6.4.4",
   "description": "Vite plugin for Electron Forge, lets you use Vite directly in your tooling",
   "repository": {
     "type": "git",
@@ -27,16 +27,16 @@
     "node": "^14.18.0 || >=16.0.0"
   },
   "dependencies": {
-    "@electron-forge/core-utils": "6.4.2",
-    "@electron-forge/plugin-base": "6.4.2",
-    "@electron-forge/shared-types": "6.4.2",
-    "@electron-forge/web-multi-logger": "6.4.2",
+    "@linked-helper/electron-forge-core-utils": "6.4.4",
+    "@linked-helper/electron-forge-plugin-base": "6.4.4",
+    "@linked-helper/electron-forge-shared-types": "6.4.4",
+    "@linked-helper/electron-forge-web-multi-logger": "6.4.4",
     "chalk": "^4.0.0",
     "debug": "^4.3.1",
     "vite": "^4.1.1"
   },
   "publishConfig": {
-    "access": "public"
+    "access": "restricted"
   },
   "files": [
     "dist",

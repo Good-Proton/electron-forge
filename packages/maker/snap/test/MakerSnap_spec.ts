@@ -1,6 +1,6 @@
 import path from 'path';
 
-import { MakerBase, MakerOptions } from '@electron-forge/maker-base';
+import { MakerBase, MakerOptions } from '@linked-helper/electron-forge-maker-base';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import { SinonStub, stub } from 'sinon';

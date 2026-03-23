@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { Transform } from 'stream';
 
-import { PublisherBase, PublisherOptions } from '@electron-forge/publisher-base';
+import { PublisherBase, PublisherOptions } from '@linked-helper/electron-forge-publisher-base';
 import debug from 'debug';
 import FormData from 'form-data';
 import fetch from 'node-fetch';

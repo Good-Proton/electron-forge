@@ -1,4 +1,4 @@
-import type { ForgeConfig } from '@electron-forge/shared-types';
+import type { ForgeConfig } from '@linked-helper/electron-forge-shared-types';
 
 const config: ForgeConfig = {
   buildIdentifier: 'typescript',

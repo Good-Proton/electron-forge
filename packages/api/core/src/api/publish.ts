@@ -1,6 +1,6 @@
 import path from 'path';
 
-import { PublisherBase } from '@electron-forge/publisher-base';
+import { PublisherBase } from '@linked-helper/electron-forge-publisher-base';
 import {
   ForgeConfigPublisher,
   ForgeListrTask,
@@ -9,7 +9,7 @@ import {
   IForgeResolvablePublisher,
   ResolvedForgeConfig,
   // ForgePlatform,
-} from '@electron-forge/shared-types';
+} from '@linked-helper/electron-forge-shared-types';
 import chalk from 'chalk';
 import debug from 'debug';
 import fs from 'fs-extra';

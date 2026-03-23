@@ -7,7 +7,7 @@ import {
   ResolvedForgeConfig,
   StartOptions,
   StartResult,
-} from '@electron-forge/shared-types';
+} from '@linked-helper/electron-forge-shared-types';
 
 export { StartOptions };
 

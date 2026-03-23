@@ -1,9 +1,9 @@
-import type { ForgeConfig } from '@electron-forge/shared-types';
-import { MakerSquirrel } from '@electron-forge/maker-squirrel';
-import { MakerZIP } from '@electron-forge/maker-zip';
-import { MakerDeb } from '@electron-forge/maker-deb';
-import { MakerRpm } from '@electron-forge/maker-rpm';
-import { VitePlugin } from '@electron-forge/plugin-vite';
+import type { ForgeConfig } from '@linked-helper/electron-forge-shared-types';
+import { MakerSquirrel } from '@linked-helper/electron-forge-maker-squirrel';
+import { MakerZIP } from '@linked-helper/electron-forge-maker-zip';
+import { MakerDeb } from '@linked-helper/electron-forge-maker-deb';
+import { MakerRpm } from '@linked-helper/electron-forge-maker-rpm';
+import { VitePlugin } from '@linked-helper/electron-forge-plugin-vite';
 
 const config: ForgeConfig = {
   packagerConfig: {},

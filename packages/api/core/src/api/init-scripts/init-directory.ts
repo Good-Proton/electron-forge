@@ -1,4 +1,4 @@
-import { ForgeListrTask } from '@electron-forge/shared-types';
+import { ForgeListrTask } from '@linked-helper/electron-forge-shared-types';
 import debug from 'debug';
 import fs from 'fs-extra';
 import logSymbols from 'log-symbols';

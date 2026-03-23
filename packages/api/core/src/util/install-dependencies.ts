@@ -1,4 +1,4 @@
-import { hasYarn, yarnOrNpmSpawn } from '@electron-forge/core-utils';
+import { hasYarn, yarnOrNpmSpawn } from '@linked-helper/electron-forge-core-utils';
 import { ExitError } from '@malept/cross-spawn-promise';
 import debug from 'debug';
 

@@ -10,7 +10,7 @@ _Note: This plugin should only be used by people who are building Electron local
 module.exports = {
   plugins: [
     {
-      name: '@electron-forge/plugin-local-electron',
+      name: '@linked-helper/electron-forge-plugin-local-electron',
       config: {
         electronPath: '/Users/me/projects/electron/out/Testing'
       }

@@ -1,6 +1,6 @@
 {
-  "name": "@electron-forge/test-utils",
-  "version": "6.4.2",
+  "name": "@linked-helper/electron-forge-test-utils",
+  "version": "6.4.4",
   "description": "Helper utilities for the Electron Forge testsuite",
   "repository": "https://github.com/electron/forge",
   "author": "Mark Lee",
@@ -16,7 +16,7 @@
     "node": ">= 14.17.5"
   },
   "publishConfig": {
-    "access": "public"
+    "access": "restricted"
   },
   "files": [
     "dist",

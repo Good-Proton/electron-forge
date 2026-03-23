@@ -11,7 +11,7 @@ module.exports = {
   // ...
   publishers: [
     {
-      name: '@electron-forge/publisher-snapcraft',
+      name: '@linked-helper/electron-forge-publisher-snapcraft',
       config: {
         release: 'latest/edge, insider/stable'
       }

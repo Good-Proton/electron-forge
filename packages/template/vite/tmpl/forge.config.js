@@ -3,25 +3,25 @@ module.exports = {
   rebuildConfig: {},
   makers: [
     {
-      name: '@electron-forge/maker-squirrel',
+      name: '@linked-helper/electron-forge-maker-squirrel',
       config: {},
     },
     {
-      name: '@electron-forge/maker-zip',
+      name: '@linked-helper/electron-forge-maker-zip',
       platforms: ['darwin'],
     },
     {
-      name: '@electron-forge/maker-deb',
+      name: '@linked-helper/electron-forge-maker-deb',
       config: {},
     },
     {
-      name: '@electron-forge/maker-rpm',
+      name: '@linked-helper/electron-forge-maker-rpm',
       config: {},
     },
   ],
   plugins: [
     {
-      name: '@electron-forge/plugin-vite',
+      name: '@linked-helper/electron-forge-plugin-vite',
       config: {
         // `build` can specify multiple entry builds, which can be Main process, Preload scripts, Worker process, etc.
         // If you are familiar with Vite configuration, it will look really familiar.

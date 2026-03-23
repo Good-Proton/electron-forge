@@ -2,8 +2,8 @@ import fs from 'node:fs/promises';
 import { AddressInfo } from 'node:net';
 import path from 'node:path';
 
-import { namedHookWithTaskFn, PluginBase } from '@electron-forge/plugin-base';
-import { ForgeMultiHookMap, StartResult } from '@electron-forge/shared-types';
+import { namedHookWithTaskFn, PluginBase } from '@linked-helper/electron-forge-plugin-base';
+import { ForgeMultiHookMap, StartResult } from '@linked-helper/electron-forge-shared-types';
 import debug from 'debug';
 // eslint-disable-next-line node/no-extraneous-import
 import { RollupWatcher } from 'rollup';
@@ -112,12 +112,12 @@ export default class VitePlugin extends PluginBase<VitePluginConfig> {
         return new Promise<void>((resolve, reject) => {
           vite
             .build({
-              // Avoid recursive builds caused by users configuring @electron-forge/plugin-vite in Vite config file.
+              // Avoid recursive builds caused by users configuring @linked-helper/electron-forge-plugin-vite in Vite config file.
               configFile: false,
               ...userConfig,
               plugins: [
                 {
-                  name: '@electron-forge/plugin-vite:start',
+                  name: '@linked-helper/electron-forge-plugin-vite:start',
                   closeBundle() {
                     resolve();
 

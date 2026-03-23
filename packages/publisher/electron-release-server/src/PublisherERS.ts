@@ -1,7 +1,7 @@
 import path from 'path';
 
-import { PublisherBase, PublisherOptions } from '@electron-forge/publisher-base';
-import { ForgeArch, ForgePlatform } from '@electron-forge/shared-types';
+import { PublisherBase, PublisherOptions } from '@linked-helper/electron-forge-publisher-base';
+import { ForgeArch, ForgePlatform } from '@linked-helper/electron-forge-shared-types';
 import debug from 'debug';
 import FormData from 'form-data';
 import fs from 'fs-extra';

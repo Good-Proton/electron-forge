@@ -1,7 +1,7 @@
 import path from 'path';
 
-import { safeYarnOrNpm } from '@electron-forge/core-utils';
-import { ForgeTemplate } from '@electron-forge/shared-types';
+import { safeYarnOrNpm } from '@linked-helper/electron-forge-core-utils';
+import { ForgeTemplate } from '@linked-helper/electron-forge-shared-types';
 import debug from 'debug';
 import { Listr } from 'listr2';
 import semver from 'semver';

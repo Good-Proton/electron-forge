@@ -1,6 +1,6 @@
 import path from 'path';
 
-import { getElectronVersion } from '@electron-forge/core-utils';
+import { getElectronVersion } from '@linked-helper/electron-forge-core-utils';
 import debug from 'debug';
 import fs from 'fs-extra';
 
@@ -39,7 +39,7 @@ export default async (dir: string): Promise<string | null> => {
         return mDir;
       }
 
-      if (packageJSON.devDependencies?.['@electron-forge/cli']) {
+      if (packageJSON.devDependencies?.['@linked-helper/electron-forge-cli']) {
         d('package.json with forge dependency found in', testPath);
         return mDir;
       }

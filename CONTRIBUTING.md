@@ -64,7 +64,7 @@ To link an existing project to your local Forge packages, use the `yarn link:pre
 above, and then run the following command in your project:
 
 ```sh
-yarn link @electron-forge/core --link-folder=path/to/forge/.links
+yarn link @linked-helper/electron-forge-core --link-folder=path/to/forge/.links
 ```
 
 Forge commands executed in your `my-app` sample project should reflect any changes in your local
@@ -137,7 +137,7 @@ Here are some things to keep in mind as you file pull requests to fix bugs, add 
 This guide is for maintainers who have:
 
 - Push access to the `electron/forge` repository.
-- Collaborator access to the `@electron-forge` packages on npm.
+- Collaborator access to the `@linked-helper` packages on npm.
 
 ### 1. Prepare your local code checkout
 
@@ -158,7 +158,7 @@ The `lerna:publish` script will automatically increment the next package version
 
 1. It creates a tagged commit that bumps the version number in `package.json` at the root and package levels
    and pushes the commit and tag to GitHub.
-1. It publishes every `@electron-forge/` package to npm.
+1. It publishes every `@linked-helper/electron-forge-` package to npm.
 
 ### 3. Publish release to GitHub
 

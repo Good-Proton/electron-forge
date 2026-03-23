@@ -1,6 +1,6 @@
 import path from 'path';
 
-import { ForgeListrTaskDefinition, ForgeTemplate, InitTemplateOptions } from '@electron-forge/shared-types';
+import { ForgeListrTaskDefinition, ForgeTemplate, InitTemplateOptions } from '@linked-helper/electron-forge-shared-types';
 import debug from 'debug';
 import fs from 'fs-extra';
 

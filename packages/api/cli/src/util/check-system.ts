@@ -2,8 +2,8 @@ import { exec } from 'child_process';
 import os from 'os';
 import path from 'path';
 
-import { utils as forgeUtils } from '@electron-forge/core';
-import { ForgeListrTask } from '@electron-forge/shared-types';
+import { utils as forgeUtils } from '@linked-helper/electron-forge-core';
+import { ForgeListrTask } from '@linked-helper/electron-forge-shared-types';
 import debug from 'debug';
 import fs from 'fs-extra';
 import semver from 'semver';

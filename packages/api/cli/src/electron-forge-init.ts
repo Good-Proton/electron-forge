@@ -1,6 +1,6 @@
 import path from 'path';
 
-import { api, InitOptions } from '@electron-forge/core';
+import { api, InitOptions } from '@linked-helper/electron-forge-core';
 import program from 'commander';
 import fs from 'fs-extra';
 

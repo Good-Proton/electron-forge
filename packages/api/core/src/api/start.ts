@@ -1,7 +1,7 @@
 import { spawn, SpawnOptions } from 'child_process';
 
-import { getElectronVersion, listrCompatibleRebuildHook } from '@electron-forge/core-utils';
-import { ElectronProcess, ForgeArch, ForgeListrTask, ForgePlatform, ResolvedForgeConfig, StartOptions } from '@electron-forge/shared-types';
+import { getElectronVersion, listrCompatibleRebuildHook } from '@linked-helper/electron-forge-core-utils';
+import { ElectronProcess, ForgeArch, ForgeListrTask, ForgePlatform, ResolvedForgeConfig, StartOptions } from '@linked-helper/electron-forge-shared-types';
 import chalk from 'chalk';
 import debug from 'debug';
 import { Listr } from 'listr2';

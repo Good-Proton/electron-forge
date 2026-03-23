@@ -1,6 +1,6 @@
 import path from 'path';
 
-import { ForgePlatform } from '@electron-forge/shared-types';
+import { ForgePlatform } from '@linked-helper/electron-forge-shared-types';
 
 type GetElectronExecutablePathParams = {
   appName: string;

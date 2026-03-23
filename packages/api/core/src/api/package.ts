@@ -1,9 +1,9 @@
 import path from 'path';
 import { promisify } from 'util';
 
-import { getElectronVersion, listrCompatibleRebuildHook } from '@electron-forge/core-utils';
-import { ForgeArch, ForgeListrTask, ForgeListrTaskDefinition, ForgePlatform, ResolvedForgeConfig } from '@electron-forge/shared-types';
 import { getHostArch } from '@electron/get';
+import { getElectronVersion, listrCompatibleRebuildHook } from '@linked-helper/electron-forge-core-utils';
+import { ForgeArch, ForgeListrTask, ForgeListrTaskDefinition, ForgePlatform, ResolvedForgeConfig } from '@linked-helper/electron-forge-shared-types';
 import chalk from 'chalk';
 import debug from 'debug';
 import packager, { FinalizePackageTargetsHookFunction, HookFunction, TargetDefinition } from 'electron-packager';

@@ -1,5 +1,5 @@
-import { MakerBase } from '@electron-forge/maker-base';
-import { ForgePlatform } from '@electron-forge/shared-types';
+import { MakerBase } from '@linked-helper/electron-forge-maker-base';
+import { ForgePlatform } from '@linked-helper/electron-forge-shared-types';
 
 interface Config {
   artifactPath: string;

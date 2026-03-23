@@ -10,7 +10,7 @@ as well.
 ## Usage
 
 ```javascript
-import Logger from '@electron-forge/web-multi-logger';
+import Logger from '@linked-helper/electron-forge-web-multi-logger';
 
 const logger = new Logger();
 

@@ -4,7 +4,7 @@ import path from 'path';
 import { S3Client } from '@aws-sdk/client-s3';
 import { Progress, Upload } from '@aws-sdk/lib-storage';
 import { Credentials } from '@aws-sdk/types';
-import { PublisherBase, PublisherOptions } from '@electron-forge/publisher-base';
+import { PublisherBase, PublisherOptions } from '@linked-helper/electron-forge-publisher-base';
 import debug from 'debug';
 
 import { PublisherS3Config } from './Config';

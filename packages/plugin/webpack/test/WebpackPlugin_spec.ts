@@ -1,7 +1,7 @@
 import * as os from 'os';
 import * as path from 'path';
 
-import { ResolvedForgeConfig } from '@electron-forge/shared-types';
+import { ResolvedForgeConfig } from '@linked-helper/electron-forge-shared-types';
 import { expect } from 'chai';
 import { IgnoreFunction } from 'electron-packager';
 import * as fs from 'fs-extra';

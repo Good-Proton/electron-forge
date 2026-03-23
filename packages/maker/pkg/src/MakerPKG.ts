@@ -1,8 +1,8 @@
 import path from 'path';
 
-import { MakerBase, MakerOptions } from '@electron-forge/maker-base';
-import { ForgePlatform } from '@electron-forge/shared-types';
 import { flatAsync } from '@electron/osx-sign';
+import { MakerBase, MakerOptions } from '@linked-helper/electron-forge-maker-base';
+import { ForgePlatform } from '@linked-helper/electron-forge-shared-types';
 
 import { MakerPKGConfig } from './Config';
 

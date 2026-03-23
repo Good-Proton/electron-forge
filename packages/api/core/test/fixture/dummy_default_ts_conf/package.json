@@ -11,7 +11,7 @@
   "author": "",
   "license": "MIT",
   "devDependencies": {
-    "@electron-forge/shared-types": "*",
+    "@linked-helper/electron-forge-shared-types": "*",
     "electron-prebuilt": "9.9.9"
   }
 }

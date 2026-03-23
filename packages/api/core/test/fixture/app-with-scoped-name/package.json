@@ -14,7 +14,7 @@
     "forge": {
       "makers": [
         {
-          "name": "@electron-forge/maker-zip",
+          "name": "@linked-helper/electron-forge-maker-zip",
           "platforms": [
             "linux"
           ]

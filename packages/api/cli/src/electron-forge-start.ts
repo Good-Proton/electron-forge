@@ -1,7 +1,7 @@
 import path from 'path';
 
-import { api, StartOptions } from '@electron-forge/core';
-import { ElectronProcess } from '@electron-forge/shared-types';
+import { api, StartOptions } from '@linked-helper/electron-forge-core';
+import { ElectronProcess } from '@linked-helper/electron-forge-shared-types';
 import program from 'commander';
 import fs from 'fs-extra';
 

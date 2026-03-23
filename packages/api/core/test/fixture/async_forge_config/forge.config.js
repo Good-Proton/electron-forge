@@ -4,7 +4,7 @@ module.exports = async function () {
     rebuildConfig: {},
     makers: [
       {
-        name: '@electron-forge/maker-zip',
+        name: '@linked-helper/electron-forge-maker-zip',
         platforms: ['darwin'],
       },
     ],

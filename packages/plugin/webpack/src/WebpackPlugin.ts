@@ -1,10 +1,10 @@
 import http from 'http';
 import path from 'path';
 
-import { getElectronVersion, listrCompatibleRebuildHook } from '@electron-forge/core-utils';
-import { namedHookWithTaskFn, PluginBase } from '@electron-forge/plugin-base';
-import { ForgeMultiHookMap, ResolvedForgeConfig, StartResult } from '@electron-forge/shared-types';
-import Logger, { Tab } from '@electron-forge/web-multi-logger';
+import { getElectronVersion, listrCompatibleRebuildHook } from '@linked-helper/electron-forge-core-utils';
+import { namedHookWithTaskFn, PluginBase } from '@linked-helper/electron-forge-plugin-base';
+import { ForgeMultiHookMap, ResolvedForgeConfig, StartResult } from '@linked-helper/electron-forge-shared-types';
+import Logger, { Tab } from '@linked-helper/electron-forge-web-multi-logger';
 import chalk from 'chalk';
 import debug from 'debug';
 import fs from 'fs-extra';

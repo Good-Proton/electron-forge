@@ -1,4 +1,4 @@
-import { PluginBase } from '@electron-forge/plugin-base';
+import { PluginBase } from '@linked-helper/electron-forge-plugin-base';
 import {
   ForgeListrTaskDefinition,
   ForgeMutatingHookFn,
@@ -9,7 +9,7 @@ import {
   IForgePluginInterface,
   ResolvedForgeConfig,
   StartResult,
-} from '@electron-forge/shared-types';
+} from '@linked-helper/electron-forge-shared-types';
 import chalk from 'chalk';
 import debug from 'debug';
 

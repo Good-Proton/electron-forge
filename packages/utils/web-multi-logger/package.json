@@ -1,6 +1,6 @@
 {
-  "name": "@electron-forge/web-multi-logger",
-  "version": "6.4.2",
+  "name": "@linked-helper/electron-forge-web-multi-logger",
+  "version": "6.4.4",
   "description": "Display multiple streams of logs in one window",
   "repository": "https://github.com/electron/forge",
   "author": "Samuel Attard",
@@ -18,7 +18,7 @@
     "node": ">= 14.17.5"
   },
   "publishConfig": {
-    "access": "public"
+    "access": "restricted"
   },
   "files": [
     "dist",

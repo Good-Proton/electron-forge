@@ -13,7 +13,7 @@ type RequireError = Error & {
 
 export function requireSearchRaw<T>(relativeTo: string, paths: string[]): T | null {
   // Attempt to locally short-circuit if we're running from a checkout of forge
-  if (__dirname.includes('forge/packages/api/core/') && paths.length === 1 && paths[0].startsWith('@electron-forge/')) {
+  if (__dirname.includes('forge/packages/api/core/') && paths.length === 1 && paths[0].startsWith('@linked-helper/electron-forge-')) {
     const [moduleType, moduleName] = paths[0].split('/')[1].split('-');
     try {
       const localPath = path.resolve(__dirname, '..', '..', '..', '..', moduleType, moduleName);

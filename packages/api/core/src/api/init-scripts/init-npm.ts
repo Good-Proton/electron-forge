@@ -1,7 +1,7 @@
 import path from 'path';
 
-import { safeYarnOrNpm } from '@electron-forge/core-utils';
-import { ForgeListrTask } from '@electron-forge/shared-types';
+import { safeYarnOrNpm } from '@linked-helper/electron-forge-core-utils';
+import { ForgeListrTask } from '@linked-helper/electron-forge-shared-types';
 import debug from 'debug';
 import fs from 'fs-extra';
 
@@ -11,7 +11,7 @@ const d = debug('electron-forge:init:npm');
 const corePackage = fs.readJsonSync(path.resolve(__dirname, '../../../package.json'));
 
 export function siblingDep(name: string): string {
-  return `@electron-forge/${name}@^${corePackage.version}`;
+  return `@linked-helper/electron-forge-${name}@^${corePackage.version}`;
 }
 
 export const deps = ['electron-squirrel-startup'];

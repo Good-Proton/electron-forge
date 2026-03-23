@@ -7,7 +7,7 @@ import type { Plugin } from 'vite';
  */
 export function externalBuiltins() {
   return <Plugin>{
-    name: '@electron-forge/plugin-vite:external-builtins',
+    name: '@linked-helper/electron-forge-plugin-vite:external-builtins',
     config(config) {
       const nativeModules = builtinModules.filter((e) => !e.startsWith('_'));
       const builtins = ['electron', ...nativeModules, ...nativeModules.map((m) => `node:${m}`)];

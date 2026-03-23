@@ -1,6 +1,6 @@
 import path from 'path';
 
-import { ResolvedForgeConfig } from '@electron-forge/shared-types';
+import { ResolvedForgeConfig } from '@linked-helper/electron-forge-shared-types';
 import { expect } from 'chai';
 
 import findConfig, { forgeConfigIsValidFilePath, renderConfigTemplate } from '../../src/util/forge-config';
@@ -32,7 +32,7 @@ describe('forge-config', () => {
       ...defaults,
       makers: [
         {
-          name: '@electron-forge/maker-zip',
+          name: '@linked-helper/electron-forge-maker-zip',
           platforms: ['darwin'],
         },
       ],

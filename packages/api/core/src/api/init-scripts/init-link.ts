@@ -1,7 +1,7 @@
 import path from 'path';
 
-import { safeYarnOrNpm, yarnOrNpmSpawn } from '@electron-forge/core-utils';
-import { ForgeListrTask } from '@electron-forge/shared-types';
+import { safeYarnOrNpm, yarnOrNpmSpawn } from '@linked-helper/electron-forge-core-utils';
+import { ForgeListrTask } from '@linked-helper/electron-forge-shared-types';
 import debug from 'debug';
 
 import { readRawPackageJson } from '../../util/read-package-json';
@@ -25,7 +25,7 @@ export async function initLink<T>(dir: string, task?: ForgeListrTask<T>) {
     const packageManager = safeYarnOrNpm();
     const linkFolder = path.resolve(__dirname, '..', '..', '..', '..', '..', '..', '.links');
     for (const packageName of Object.keys(packageJson.devDependencies)) {
-      if (packageName.startsWith('@electron-forge/')) {
+      if (packageName.startsWith('@linked-helper/electron-forge-')) {
         if (task) task.output = `${packageManager} link --link-folder ${linkFolder} ${packageName}`;
         await yarnOrNpmSpawn(['link', '--link-folder', linkFolder, packageName], {
           cwd: dir,

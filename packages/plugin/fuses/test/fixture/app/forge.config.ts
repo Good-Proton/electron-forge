@@ -1,8 +1,8 @@
 import path from 'path';
 
-import { FusesPlugin } from '@electron-forge/plugin-fuses';
-import { ForgeConfig } from '@electron-forge/shared-types';
 import { FuseV1Options, FuseVersion } from '@electron/fuses';
+import { FusesPlugin } from '@linked-helper/electron-forge-plugin-fuses';
+import { ForgeConfig } from '@linked-helper/electron-forge-shared-types';
 import fsExtra from 'fs-extra';
 
 const forgeConfig: ForgeConfig = {

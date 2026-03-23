@@ -5,7 +5,7 @@ import {
   ForgeSimpleHookFn,
   ForgeSimpleHookSignatures,
   ResolvedForgeConfig,
-} from '@electron-forge/shared-types';
+} from '@linked-helper/electron-forge-shared-types';
 import chalk from 'chalk';
 import debug from 'debug';
 

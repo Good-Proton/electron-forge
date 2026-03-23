@@ -1,4 +1,4 @@
-import { ForgeTemplate } from '@electron-forge/shared-types';
+import { ForgeTemplate } from '@linked-helper/electron-forge-shared-types';
 import debug from 'debug';
 import resolvePackage from 'resolve-package';
 
@@ -10,9 +10,9 @@ export const findTemplate = async (dir: string, template: string): Promise<Forge
   let templateModulePath!: string;
   const resolveTemplateTypes = [
     ['global', `electron-forge-template-${template}`],
-    ['global', `@electron-forge/template-${template}`],
+    ['global', `@linked-helper/electron-forge-template-${template}`],
     ['local', `electron-forge-template-${template}`],
-    ['local', `@electron-forge/template-${template}`],
+    ['local', `@linked-helper/electron-forge-template-${template}`],
     ['local', template],
   ];
   let foundTemplate = false;

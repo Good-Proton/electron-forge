@@ -1,5 +1,5 @@
-import { PluginBase } from '@electron-forge/plugin-base';
-import { ForgeHookFn, ForgeHookMap } from '@electron-forge/shared-types';
+import { PluginBase } from '@linked-helper/electron-forge-plugin-base';
+import { ForgeHookFn, ForgeHookMap } from '@linked-helper/electron-forge-shared-types';
 
 import { AutoUnpackNativesConfig } from './Config';
 

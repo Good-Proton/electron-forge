@@ -1,6 +1,6 @@
 {
-  "name": "@electron-forge/maker-deb",
-  "version": "6.4.2",
+  "name": "@linked-helper/electron-forge-maker-deb",
+  "version": "6.4.4",
   "description": "Deb maker for Electron Forge",
   "repository": "https://github.com/electron/forge",
   "author": "Samuel Attard",
@@ -18,14 +18,14 @@
     "node": ">= 14.17.5"
   },
   "dependencies": {
-    "@electron-forge/maker-base": "6.4.2",
-    "@electron-forge/shared-types": "6.4.2"
+    "@linked-helper/electron-forge-maker-base": "6.4.4",
+    "@linked-helper/electron-forge-shared-types": "6.4.4"
   },
   "optionalDependencies": {
     "electron-installer-debian": "^3.2.0"
   },
   "publishConfig": {
-    "access": "public"
+    "access": "restricted"
   },
   "files": [
     "dist",

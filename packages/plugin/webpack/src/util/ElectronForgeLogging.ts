@@ -1,4 +1,4 @@
-import { Tab } from '@electron-forge/web-multi-logger';
+import { Tab } from '@linked-helper/electron-forge-web-multi-logger';
 import { Compiler } from 'webpack';
 
 const pluginName = 'ElectronForgeLogging';

@@ -1,9 +1,16 @@
 import path from 'path';
 
-import { getElectronVersion } from '@electron-forge/core-utils';
-import { MakerBase } from '@electron-forge/maker-base';
-import { ForgeArch, ForgeConfigMaker, ForgeMakeResult, ForgePlatform, IForgeResolvableMaker, ResolvedForgeConfig } from '@electron-forge/shared-types';
 import { getHostArch } from '@electron/get';
+import { getElectronVersion } from '@linked-helper/electron-forge-core-utils';
+import { MakerBase } from '@linked-helper/electron-forge-maker-base';
+import {
+  ForgeArch,
+  ForgeConfigMaker,
+  ForgeMakeResult,
+  ForgePlatform,
+  IForgeResolvableMaker,
+  ResolvedForgeConfig,
+} from '@linked-helper/electron-forge-shared-types';
 import chalk from 'chalk';
 import filenamify from 'filenamify';
 import fs from 'fs-extra';
